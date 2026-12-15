@@ -1,15 +1,29 @@
-# Too Big to Co-Move
+<p align="center">
+  <a href="https://www.tanishkyadav.me/research/concentrated-sectors"><img src=".github/readme/banner.svg" width="100%" alt="Too Big to Co-Move. Concentrated sectors co-move less with the rest of the market, in the S&P 500 and ten other markets. Concentration does not explain why markets disconnected."></a>
+</p>
 
-**Concentration and Sector Connectedness Around the World**
+<p align="center">
+  <a href="https://ssrn.com/abstract=6475898"><img src="https://img.shields.io/static/v1?label=SSRN&message=6475898&color=BF8A24&labelColor=0B0A11&style=flat-square" alt="SSRN 6475898"></a>
+  <img src="https://img.shields.io/static/v1?label=status&message=preprint%2C%20not%20peer%20reviewed&color=2A2140&labelColor=0B0A11&style=flat-square" alt="Preprint, not peer reviewed">
+  <img src="https://img.shields.io/static/v1?label=markets&message=11&color=2A2140&labelColor=0B0A11&style=flat-square" alt="11 markets">
+  <img src="https://img.shields.io/static/v1?label=license&message=MIT&color=2A2140&labelColor=0B0A11&style=flat-square" alt="MIT">
+  <a href="https://www.tanishkyadav.me/research/concentrated-sectors"><img src="https://img.shields.io/static/v1?label=paper%20page&message=tanishkyadav.me&color=BF8A24&labelColor=0B0A11&style=flat-square" alt="Paper page"></a>
+</p>
 
-**Author:** Tanishk Yadav, New York University, Tandon School of Engineering\
-**Status:** SSRN preprint [6475898](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6475898), October 2026. Not peer reviewed.\
-**Paper, figures and summary:** [tanishkyadav.me/research/concentrated-sectors](https://www.tanishkyadav.me/research/concentrated-sectors)\
-**Manuscript:** [`paper/v3/manuscript.pdf`](paper/v3/manuscript.pdf)
+<p align="center">
+  <b><a href="https://www.tanishkyadav.me/research/concentrated-sectors">Paper page</a></b> ·
+  <a href="paper/v3/manuscript.pdf">Manuscript (PDF)</a> ·
+  <a href="https://ssrn.com/abstract=6475898">SSRN</a> ·
+  <a href="#reproducing">Reproduce</a> ·
+  <a href="#cite">Cite</a>
+</p>
 
-![Top-three share and co-movement with the rest of the market, uncapped constituent returns: change from late 2018 to the twelve months ending August 2026, and the within-sector relationship with sector and month fixed effects](paper/v3/fig/fig5_concentration_link.png)
+**Tanishk Yadav**, New York University, Tandon School of Engineering. SSRN preprint 6475898, October 2026. Not peer reviewed.
 
----
+<p align="center"><img src=".github/readme/stats.svg" width="100%" alt="Key results: a one-point rise in top-three share lowers monthly R-squared by 0.75 points (permutation p = 0.04); in 78% of 933 sector-years the top three co-move less than the rest; holding concentration at 2018 levels explains under 1 point of a 28-point fall; 0 of 110 lead-lag links survive robust tests."></p>
+
+<p align="center"><img src="paper/v3/fig/fig5_concentration_link.png" width="100%" alt="Top-three share and co-movement with the rest of the market, uncapped constituent returns: change from late 2018 to the twelve months ending August 2026, and the within-sector relationship with sector and month fixed effects"></p>
+<p align="center"><sub>Top-three share and co-movement with the rest of the market, uncapped constituent returns. Left: change in sector R² against the change in top-three share, 2018-19 to 2025-26. Right: binned scatter after removing sector and month fixed effects.</sub></p>
 
 ## Question
 
@@ -39,7 +53,8 @@ The ten largest firms rose from 24% to 41% of S&P 500 market capitalization betw
 **Keywords:** connectedness, market concentration, granularity, normalization, randomization inference, TVP-VAR\
 **JEL:** C12, C23, C32, G12, L11
 
-![Granular pattern and sector co-movement in eleven markets](paper/v3/fig/fig6_granular_world.png)
+<p align="center"><img src="paper/v3/fig/fig6_granular_world.png" width="100%" alt="Granular pattern and sector co-movement in eleven markets"></p>
+<p align="center"><sub>Granular pattern and sector co-movement in eleven markets. Left: R² of each sector's three largest firms and of the rest of the sector on the market's other sectors. Right: mean squared pairwise correlation among sector returns by year.</sub></p>
 
 ## Data
 
@@ -50,6 +65,9 @@ The ten largest firms rose from 24% to 41% of S&P 500 market capitalization betw
 - **Source:** prices and share counts from Yahoo Finance via `yfinance`; index membership from Wikipedia's constituent lists (including S&P 500 additions and removals), the JPX TOPIX weight file, and the B3 Ibovespa portfolio.
 
 ## Methods
+
+<p align="center"><img src=".github/readme/pipeline.svg" width="100%" alt="Method: panels, filtered connectedness, monthly co-movement, inference for slow-moving regressors, ten more markets."></p>
+
 
 1. Filtered TVP-VAR connectedness (Antonakakis, Chatziantoniou and Gabauer 2020) with a forgetting-factor Kalman filter (Koop and Korobilis 2013), so each daily estimate uses only data available that day; static Diebold-Yilmaz (2012) connectedness as the benchmark.
 2. Co-movement measured afresh each month: the R² of a sector's return on the equal-weighted return of the other sectors, and its average squared correlation with them.
@@ -116,3 +134,7 @@ Yadav, Tanishk (2026). "Too Big to Co-Move: Concentration and Sector Connectedne
 ## License
 
 MIT
+
+<br>
+
+<p align="center"><sub>Tanishk Yadav · MS Financial Engineering, New York University · <a href="https://www.tanishkyadav.me">tanishkyadav.me</a><br>Research project, not investment advice.</sub></p>
