@@ -133,7 +133,7 @@ Yadav, Tanishk (2026). "Too Big to Co-Move: Concentration and Sector Connectedne
 
 ## License
 
-MIT
+Code: [MIT](LICENSE). Data files come from Yahoo Finance, Wikipedia's constituent lists, the JPX TOPIX weight file and the B3 Ibovespa portfolio, and stay under those sources' terms.
 
 <br>
 
